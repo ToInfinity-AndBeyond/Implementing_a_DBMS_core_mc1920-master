@@ -1,0 +1,14 @@
+.dir-locals.el
+.vscode
+.vs
+dbgen/
+data/tpch_*MB/
+build/
+Debug/
+Release/
+MinSizeRel/
+RelWithDebInfo/
+.DS_Store
+
+!EagerLoaderEngine/dependencies/
+!LazyLoaderEngine/dependencies/
